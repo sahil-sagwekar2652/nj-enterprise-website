@@ -3,15 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PlastoGuard | HDPE Fittings &amp; Flanges Technical Catalogue</title>
-  <meta name="description" content="Official PlastoGuard technical dimension catalogue for PE100/PE80 HDPE Electrofusion Fittings, Butt Fusion Fittings, Fabricated Segmented Fittings and Flanges compliant with IS 4984, ISO 4427, IS 8360, DIN 2501, and ANSI B16.5." />
+  <title>PlastoGuard | HDPE Fittings &amp; Flanges Catalogue</title>
+  <meta name="description" content="Official PlastoGuard HDPE Fittings and Flanges product catalogue featuring Electrofusion Fittings, Butt Fusion Fittings, Fabricated Fittings, Flanges, and Backing Rings." />
   <link rel="canonical" href="https://plastoguard.com/pipes-and-fittings/catalogue/index.html" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-  <!-- Fonts matching DESIGN.md -->
+  <!-- Icons for screen controls -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
 
   <style>
@@ -21,16 +20,15 @@
       --navy-panel: #0f172a;
       --cad-slate: #334155;
       --cad-muted: #475569;
-      --cad-border: rgba(51, 65, 85, 0.16);
+      --cad-border: rgba(51, 65, 85, 0.18);
       --cad-border-strong: rgba(51, 65, 85, 0.30);
       --orange: #F97316;
-      --orange-ink: #c2410c;      /* >= 5.1:1 WCAG AA on white & #fff7ed */
+      --orange-ink: #c2410c;
       --orange-hover: #ea580c;
       --orange-tint: #fff7ed;
-      --orange-pill-bg: #ffedd5;
-      --surface-ice: #f8f9ff;
       --surface-row-alt: #f4f7ff;
       --surface-white: #ffffff;
+      --font-sans: Arial, 'Liberation Sans', Helvetica, sans-serif;
     }
 
     * {
@@ -56,7 +54,7 @@
       background-image: radial-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px);
       background-size: 28px 28px;
       color: var(--navy-ink);
-      font-family: 'Hanken Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: var(--font-sans);
       line-height: 1.35;
       font-variant-numeric: tabular-nums;
       -webkit-font-smoothing: antialiased;
@@ -80,6 +78,7 @@
       justify-content: space-between;
       gap: 14px;
       box-shadow: 0 8px 24px rgba(2, 6, 23, 0.45);
+      font-family: var(--font-sans);
     }
 
     .catalog-toolbar::after {
@@ -107,21 +106,20 @@
     }
 
     .brand-title {
-      font-family: 'Hanken Grotesk', sans-serif;
-      font-weight: 800;
+      font-weight: 700;
       font-size: 1.05rem;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       color: #ffffff;
       line-height: 1.1;
     }
 
     .brand-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.70rem;
+      font-size: 0.72rem;
       color: var(--orange);
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       margin-top: 2px;
+      font-weight: 700;
     }
 
     .nav-pills {
@@ -133,9 +131,8 @@
     }
 
     .nav-pill {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.74rem;
-      font-weight: 600;
+      font-size: 0.78rem;
+      font-weight: 700;
       color: #cbd5e1;
       text-decoration: none;
       padding: 6px 12px;
@@ -156,7 +153,7 @@
       color: var(--navy-deep);
       background: var(--orange);
       border-color: var(--orange);
-      font-weight: 800;
+      font-weight: 700;
     }
 
     .action-buttons {
@@ -171,11 +168,10 @@
       gap: 6px;
       padding: 8px 16px;
       border-radius: 9999px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.75rem;
+      font-size: 0.78rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       text-decoration: none;
       cursor: pointer;
       transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -185,7 +181,6 @@
     .btn-print {
       background: var(--orange);
       color: var(--navy-deep);
-      font-weight: 800;
       box-shadow: 0 4px 12px rgba(2, 6, 23, 0.35);
     }
 
@@ -233,7 +228,6 @@
       break-after: page;
     }
 
-    /* Signature Industrial Top Trim Bar on every page */
     .catalog-page::before {
       content: '';
       position: absolute;
@@ -244,7 +238,6 @@
       background: linear-gradient(90deg, var(--orange) 0%, var(--orange) 52mm, var(--navy-deep) 52mm, var(--navy-deep) 100%);
     }
 
-    /* Blueprint Dot Texture Pattern Utility */
     .cad-grid-bg {
       background-image: radial-gradient(rgba(203, 213, 225, 0.16) 1px, transparent 1px);
       background-size: 16px 16px;
@@ -255,7 +248,7 @@
        ========================================== */
     .page-master-header {
       flex-shrink: 0;
-      margin-bottom: 5px;
+      margin-bottom: 6px;
     }
 
     .master-header-top {
@@ -282,30 +275,19 @@
     }
 
     .page-master-header .brand-name {
-      font-family: 'Hanken Grotesk', sans-serif;
-      font-weight: 900;
-      font-size: 1.28rem;
-      color: var(--navy-deep);
-      letter-spacing: 0.04em;
-      line-height: 1;
-    }
-
-    .page-master-header .division-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
       font-weight: 700;
-      color: var(--orange-ink);
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin-top: 2px;
+      font-size: 1.32rem;
+      color: var(--navy-deep);
+      letter-spacing: 0.03em;
+      line-height: 1;
     }
 
     .header-meta {
       text-align: right;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
+      font-size: 0.76rem;
       color: var(--cad-muted);
       line-height: 1.35;
+      font-weight: 600;
     }
 
     .header-meta strong {
@@ -317,21 +299,17 @@
       background-color: var(--navy-deep);
       color: #ffffff;
       border-radius: 8px;
-      padding: 8px 14px;
+      padding: 10px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
       border: 1px solid rgba(51, 65, 85, 0.5);
-      position: relative;
-      overflow: hidden;
     }
 
     .master-banner .banner-title {
-      font-family: 'Hanken Grotesk', sans-serif;
-      font-weight: 900;
-      font-size: 1.38rem;
-      letter-spacing: -0.01em;
+      font-weight: 700;
+      font-size: 1.48rem;
+      letter-spacing: 0.01em;
       color: #ffffff;
       text-transform: uppercase;
       line-height: 1.1;
@@ -339,44 +317,6 @@
 
     .master-banner .banner-title span {
       color: var(--orange);
-    }
-
-    .master-banner .banner-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      color: #cbd5e1;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      margin-top: 2px;
-      white-space: nowrap;
-    }
-
-    .standards-pill-group {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      align-items: center;
-      gap: 4px;
-      max-width: 48%;
-    }
-
-    .badge-std {
-      background: rgba(51, 65, 85, 0.55);
-      border: 1px solid rgba(203, 213, 225, 0.25);
-      color: #f8fafc;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 4px;
-      white-space: nowrap;
-    }
-
-    .badge-std.accent {
-      background: var(--orange);
-      border-color: var(--orange);
-      color: var(--navy-deep);
-      font-weight: 800;
     }
 
     /* ==========================================
@@ -398,37 +338,25 @@
     }
 
     .page-header .brand-name {
-      font-family: 'Hanken Grotesk', sans-serif;
-      font-weight: 900;
-      font-size: 0.92rem;
+      font-weight: 700;
+      font-size: 1.00rem;
       color: var(--navy-deep);
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       line-height: 1;
     }
 
-    .page-header .division-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      font-weight: 700;
-      color: var(--orange-ink);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      margin-top: 1px;
-    }
-
     /* ==========================================
-       SLEEK CATEGORY HEADING STRIP
+       CATEGORY HEADING STRIP
        ========================================== */
     .section-header-strip {
       display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 4px 0 5px 0;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 4px 0 6px 0;
       border-bottom: 2px solid var(--navy-deep);
       position: relative;
       flex-shrink: 0;
-      margin-bottom: 2px;
+      margin-bottom: 3px;
     }
 
     .section-header-strip::after {
@@ -436,7 +364,7 @@
       position: absolute;
       left: 0;
       bottom: -2px;
-      width: 44mm;
+      width: 48mm;
       height: 2px;
       background: var(--orange);
     }
@@ -444,41 +372,29 @@
     .section-title-group {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
     }
 
     .section-dot {
-      width: 9px;
-      height: 9px;
+      width: 10px;
+      height: 10px;
       border-radius: 2px;
       background: var(--orange);
       flex-shrink: 0;
     }
 
     .catalog-section-title {
-      font-family: 'Hanken Grotesk', sans-serif;
-      font-weight: 900;
-      font-size: 1.08rem;
+      font-weight: 700;
+      font-size: 1.24rem;
       color: var(--navy-deep);
-      letter-spacing: -0.015em;
+      letter-spacing: 0.01em;
       line-height: 1;
       text-transform: uppercase;
       white-space: nowrap;
     }
 
-    .catalog-section-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      font-weight: 700;
-      color: var(--cad-slate);
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      text-align: right;
-      white-space: nowrap;
-    }
-
     /* ==========================================
-       PRODUCT ROWS — SLEEK ARCHITECTURAL BANDS
+       PRODUCT ROWS — LARGE PHOTOS & LARGER READABLE ARIAL TABLE
        ========================================== */
     .products-list {
       flex-grow: 1;
@@ -491,14 +407,13 @@
     .item-row {
       display: flex;
       align-items: center;
-      padding: 3px 8px;
+      padding: 4px 10px;
       border-bottom: 1px solid var(--cad-border);
       flex: 1 1 0;
       min-height: 0;
       border-radius: 6px;
     }
 
-    /* Subtle Industrial Precision Bench striping for scannability without boxes */
     .item-row:nth-child(even) {
       background-color: var(--surface-row-alt);
     }
@@ -509,160 +424,96 @@
 
     /* Expanded, Borderless Transparent Image Stage */
     .item-image-col {
-      flex: 0 0 195px;
-      width: 195px;
+      flex: 0 0 198px;
+      width: 198px;
       height: 100%;
-      max-height: 106px;
+      max-height: 108px;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding-right: 12px;
+      padding-right: 14px;
     }
 
     .item-image-col img {
       max-width: 100%;
-      max-height: 103px;
+      max-height: 105px;
       width: auto;
       height: auto;
       object-fit: contain;
     }
 
-    /* Page 3 has 7 items with no corporate footer -> maximize image height even more */
+    /* Page 3 has 7 items -> maximize image height even further */
     #page-3 .item-image-col {
-      max-height: 118px;
+      max-height: 120px;
     }
     #page-3 .item-image-col img {
-      max-height: 114px;
+      max-height: 116px;
     }
 
-    /* Product Details Typography & Dimension Pill Hierarchy */
+    /* Product Details Typography & Size Pill */
     .item-info-col {
       flex: 1;
       min-width: 0;
       display: flex;
       flex-direction: column;
       justify-content: center;
-      gap: 4px;
-      padding-left: 8px;
-    }
-
-    .item-header-line {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      gap: 7px;
+      padding-left: 10px;
     }
 
     .item-title-wrap {
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
       min-width: 0;
     }
 
     .item-index {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      font-weight: 800;
+      font-size: 0.82rem;
+      font-weight: 700;
       color: var(--orange-ink);
       background: var(--orange-tint);
-      border: 1px solid rgba(249, 115, 22, 0.35);
-      padding: 1px 5px;
+      border: 1px solid rgba(249, 115, 22, 0.40);
+      padding: 2px 7px;
       border-radius: 4px;
       flex-shrink: 0;
     }
 
     .item-name {
-      font-family: 'Hanken Grotesk', sans-serif;
-      font-weight: 800;
-      font-size: 1.02rem;
-      color: var(--navy-ink);
-      line-height: 1.15;
-      letter-spacing: -0.015em;
-    }
-
-    .item-material-chip {
-      font-family: 'JetBrains Mono', monospace;
       font-weight: 700;
-      font-size: 0.69rem;
-      color: #ffffff;
-      background: var(--navy-deep);
-      padding: 2px 8px;
-      border-radius: 4px;
-      letter-spacing: 0.03em;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .item-material-chip::before {
-      content: '';
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      background: var(--orange);
-    }
-
-    .item-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      font-weight: 600;
-      color: var(--cad-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-      padding-left: 32px;
+      font-size: 1.24rem;
+      color: var(--navy-ink);
+      line-height: 1.18;
     }
 
     .item-specs-line {
       display: flex;
-      flex-wrap: wrap;
+      align-items: center;
+      padding-left: 38px;
+    }
+
+    .item-size-pill {
+      display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding-left: 32px;
-      margin-top: 1px;
-    }
-
-    .item-range-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
       background: var(--orange-tint);
-      border: 1px solid rgba(249, 115, 22, 0.42);
-      padding: 5px 11px;
-      border-radius: 5px;
+      border: 1px solid rgba(249, 115, 22, 0.45);
+      padding: 5px 13px;
+      border-radius: 6px;
     }
 
-    .item-range-label {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      font-weight: 800;
+    .item-size-label {
+      font-size: 0.90rem;
+      font-weight: 700;
       color: var(--orange-ink);
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
     }
 
-    .item-range-val {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
-      font-weight: 800;
-      color: var(--navy-deep);
-      letter-spacing: 0.01em;
-    }
-
-    .item-pressure-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: var(--surface-white);
-      border: 1px solid var(--cad-border-strong);
-      padding: 5px 10px;
-      border-radius: 5px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
+    .item-size-val {
+      font-size: 1.05rem;
       font-weight: 700;
-      color: var(--cad-slate);
+      color: var(--navy-deep);
     }
 
     /* ==========================================
@@ -673,10 +524,10 @@
       align-items: center;
       justify-content: space-between;
       border-top: 1px solid var(--cad-border-strong);
-      padding-top: 4px;
+      padding-top: 5px;
       margin-top: 4px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
+      font-size: 0.74rem;
+      font-weight: 600;
       color: var(--cad-muted);
       flex-shrink: 0;
     }
@@ -690,33 +541,32 @@
     .footer-badge {
       background: var(--navy-deep);
       color: #ffffff;
-      padding: 1.5px 7px;
+      padding: 2px 8px;
       border-radius: 3px;
       font-weight: 700;
       letter-spacing: 0.04em;
     }
 
     .footer-page-num {
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 800;
-      font-size: 0.72rem;
+      font-weight: 700;
+      font-size: 0.78rem;
       color: var(--navy-deep);
       background: var(--orange);
-      padding: 1.5px 9px;
+      padding: 2px 10px;
       border-radius: 4px;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.04em;
     }
 
     /* ==========================================
-       PAGE 4 CORPORATE CONTACT & PROCUREMENT FOOTER
+       PAGE 4 CORPORATE CONTACT FOOTER
        ========================================== */
     .last-page-footer-block {
       background-color: var(--navy-deep);
       color: #ffffff;
       border-radius: 8px;
       border: 1px solid rgba(51, 65, 85, 0.55);
-      padding: 9px 13px 8px 13px;
-      margin-top: 5px;
+      padding: 10px 14px;
+      margin-top: 6px;
       flex-shrink: 0;
     }
 
@@ -724,19 +574,19 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid rgba(203, 213, 225, 0.16);
-      padding-bottom: 4px;
-      margin-bottom: 5px;
+      border-bottom: 1px solid rgba(203, 213, 225, 0.18);
+      padding-bottom: 6px;
+      margin-bottom: 7px;
     }
 
     .footer-brand {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
     }
 
     .footer-logo {
-      height: 24px;
+      height: 26px;
       width: auto;
       background: #ffffff;
       padding: 2px 4px;
@@ -744,79 +594,50 @@
     }
 
     .footer-title {
-      font-family: 'Hanken Grotesk', sans-serif;
-      font-weight: 900;
-      font-size: 0.90rem;
-      letter-spacing: 0.04em;
+      font-weight: 700;
+      font-size: 0.98rem;
+      letter-spacing: 0.03em;
       line-height: 1;
       color: #ffffff;
-    }
-
-    .footer-sub {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      color: var(--orange);
-      letter-spacing: 0.04em;
-      margin-top: 2px;
-      display: block;
     }
 
     .footer-gstin {
       background: var(--orange);
       color: var(--navy-deep);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.69rem;
-      font-weight: 800;
-      padding: 2px 8px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 3px 9px;
       border-radius: 4px;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
     }
 
     .footer-grid-cols {
       display: grid;
       grid-template-columns: 1.15fr 0.9fr 1.35fr;
-      gap: 10px;
-      font-size: 0.69rem;
-      line-height: 1.32;
+      gap: 12px;
+      font-size: 0.74rem;
+      line-height: 1.38;
     }
 
     .footer-col-label {
-      font-family: 'JetBrains Mono', monospace;
       font-size: 0.69rem;
-      color: #94a3b8;
+      font-weight: 700;
+      color: var(--orange);
       text-transform: uppercase;
       letter-spacing: 0.04em;
       display: block;
-      margin-bottom: 1px;
+      margin-bottom: 2px;
     }
 
     .footer-grid-cols a {
       color: #ffffff;
       text-decoration: none;
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 600;
+      font-weight: 700;
     }
 
     .footer-grid-cols a:hover {
       color: var(--orange);
       text-decoration: underline;
-    }
-
-    .footer-accent-key {
-      color: var(--orange);
-      font-weight: 700;
-    }
-
-    .footer-bottom-notice {
-      margin-top: 4px;
-      padding-top: 4px;
-      border-top: 1px solid rgba(203, 213, 225, 0.14);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.65rem;
-      color: #cbd5e1;
-      font-family: 'JetBrains Mono', monospace;
     }
 
     /* ==========================================
@@ -831,15 +652,9 @@
         padding: 16px;
       }
       .item-image-col {
-        flex: 0 0 110px;
-        width: 110px;
+        flex: 0 0 115px;
+        width: 115px;
       }
-      .item-header-line {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 4px;
-      }
-      .item-sub,
       .item-specs-line {
         padding-left: 0;
       }
@@ -897,7 +712,7 @@
       <img src="/plastoguard-logo.png" alt="PlastoGuard Logo" class="brand-logo" />
       <div>
         <div class="brand-title">PLASTOGUARD PIPING SYSTEMS</div>
-        <div class="brand-sub">HDPE Fittings &amp; Flanges Technical Catalogue</div>
+        <div class="brand-sub">HDPE Fittings &amp; Flanges Catalogue</div>
       </div>
     </div>
 
@@ -932,40 +747,32 @@
          ========================================== -->
     <article id="page-1" class="catalog-page">
 
-      <!-- Master Corporate Heading Section -->
+      <!-- Master Heading Section -->
       <header class="page-master-header">
         <div class="master-header-top">
           <div class="brand-left">
             <img src="/plastoguard-logo.png" alt="PlastoGuard Logo" class="logo-mark" />
             <div class="brand-text-col">
               <span class="brand-name">PLASTOGUARD</span>
-              <span class="division-tag">Infrastructure Piping Systems</span>
             </div>
           </div>
           <div class="header-meta">
+            <div>GSTIN: <strong>27ANMPD5199E1ZR</strong></div>
             <div><strong>sales.plastoguardind@gmail.com</strong></div>
-            <div>plastoguard.com</div>
           </div>
         </div>
 
         <div class="master-banner cad-grid-bg">
-          <div>
-            <h1 class="banner-title">HDPE Fittings &amp; Flanges <span>Catalogue</span></h1>
-            <div class="banner-sub">PE100 &amp; PE80 Pipeline Systems • 20mm – 1600mm</div>
-          </div>
-          <div class="standards-pill-group">
-            <span class="badge-std accent">IS 4984 • ISO 4427 • IS 8360</span>
-          </div>
+          <h1 class="banner-title">HDPE Fittings &amp; Flanges <span>Catalogue</span></h1>
         </div>
       </header>
 
-      <!-- Section Title Strip -->
+      <!-- Section Heading -->
       <div class="section-header-strip">
         <div class="section-title-group">
           <span class="section-dot" aria-hidden="true"></span>
           <h2 class="catalog-section-title">Electro Fusion Fittings</h2>
         </div>
-        <div class="catalog-section-sub">Black PE100 • Potable Water &amp; Gas Infrastructure</div>
       </div>
 
       <!-- 8 Electrofusion Products -->
@@ -976,16 +783,12 @@
             <img src="/images/fittings/cropped/electrofusion/coupler.png" alt="Electrofusion Coupler" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">01</span>
-                <h3 class="item-name">Electrofusion Coupler</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">01</span>
+              <h3 class="item-name">Electrofusion Coupler</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 630mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16) / SDR 17 (PN10)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -995,16 +798,12 @@
             <img src="/images/fittings/cropped/electrofusion/tee-equal.png" alt="Electrofusion Tee" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">02</span>
-                <h3 class="item-name">Electrofusion Tee</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">02</span>
+              <h3 class="item-name">Electrofusion Tee</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 500mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16) / SDR 17 (PN10)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 500mm</span></span>
             </div>
           </div>
         </div>
@@ -1014,16 +813,12 @@
             <img src="/images/fittings/cropped/electrofusion/bend-90.png" alt="Electrofusion Bend 90°" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">03</span>
-                <h3 class="item-name">Electrofusion Bend 90°</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">03</span>
+              <h3 class="item-name">Electrofusion Bend 90°</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 500mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16) / SDR 17 (PN10)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 500mm</span></span>
             </div>
           </div>
         </div>
@@ -1033,16 +828,12 @@
             <img src="/images/fittings/cropped/electrofusion/bend-45.png" alt="Electrofusion Bend 45°" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">04</span>
-                <h3 class="item-name">Electrofusion Bend 45°</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">04</span>
+              <h3 class="item-name">Electrofusion Bend 45°</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">63mm to 315mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16) / SDR 17 (PN10)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">63mm to 315mm</span></span>
             </div>
           </div>
         </div>
@@ -1052,16 +843,12 @@
             <img src="/images/fittings/cropped/electrofusion/reducer.png" alt="Electrofusion Reducer" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">05</span>
-                <h3 class="item-name">Electrofusion Reducer</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">05</span>
+              <h3 class="item-name">Electrofusion Reducer</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">32mm to 315mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16) / SDR 17 (PN10)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">32mm to 315mm</span></span>
             </div>
           </div>
         </div>
@@ -1071,16 +858,12 @@
             <img src="/images/fittings/cropped/electrofusion/reducing-tee.png" alt="Electrofusion Reducing Tee" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">06</span>
-                <h3 class="item-name">Electrofusion Reducing Tee</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">06</span>
+              <h3 class="item-name">Electrofusion Reducing Tee</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 500mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16) / SDR 17 (PN10)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 500mm</span></span>
             </div>
           </div>
         </div>
@@ -1090,16 +873,12 @@
             <img src="/images/fittings/cropped/electrofusion/end-cap.png" alt="Electrofusion End Cap" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">07</span>
-                <h3 class="item-name">Electrofusion End Cap</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">07</span>
+              <h3 class="item-name">Electrofusion End Cap</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 160mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16) / SDR 17 (PN10)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 160mm</span></span>
             </div>
           </div>
         </div>
@@ -1109,17 +888,12 @@
             <img src="/images/fittings/cropped/electrofusion/tapping-saddle.png" alt="Electrofusion Branch Tapping Saddle" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">08</span>
-                <h3 class="item-name">Electrofusion Branch Tapping Saddle</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">08</span>
+              <h3 class="item-name">Electrofusion Branch Tapping Saddle</h3>
             </div>
-            <div class="item-sub">With Female BSP Threading Outlet</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">63mm to 225mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">63mm to 225mm</span></span>
             </div>
           </div>
         </div>
@@ -1147,7 +921,7 @@
           <span class="brand-name">PLASTOGUARD</span>
         </div>
         <div class="header-meta">
-          <div>ISO 4427-3 • IS 4984 • DIN 8074</div>
+          <div>GSTIN: <strong>27ANMPD5199E1ZR</strong></div>
         </div>
       </header>
 
@@ -1156,7 +930,6 @@
           <span class="section-dot" aria-hidden="true"></span>
           <h2 class="catalog-section-title">Butt Fusion Fittings — Short Spigot</h2>
         </div>
-        <div class="catalog-section-sub">PE80 &amp; PE100 • Injection Molded • 20mm – 1200mm</div>
       </div>
 
       <div class="products-list">
@@ -1166,17 +939,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-stub-flange.png" alt="Stub Flanges / Flange Adapter" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">01</span>
-                <h3 class="item-name">Stub Flanges / Flange Adapter</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">01</span>
+              <h3 class="item-name">Stub Flanges / Flange Adapter</h3>
             </div>
-            <div class="item-sub">For Butt Fusion • SDR 11, SDR 17 &amp; SDR 21</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 1200mm</span></span>
-              <span class="item-pressure-pill">PN 6, PN 10 &amp; PN 16</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 1200mm</span></span>
             </div>
           </div>
         </div>
@@ -1186,17 +954,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-concentric-reducer.png" alt="Concentric Reducer" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">02</span>
-                <h3 class="item-name">Concentric Reducer</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">02</span>
+              <h3 class="item-name">Concentric Reducer</h3>
             </div>
-            <div class="item-sub">&gt;4-Step Reduction Available On Request</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 800mm</span></span>
-              <span class="item-pressure-pill">SDR 11 &amp; SDR 17</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 800mm</span></span>
             </div>
           </div>
         </div>
@@ -1206,17 +969,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-excentric-reducer.png" alt="Excentric Reducer" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">03</span>
-                <h3 class="item-name">Excentric Reducer</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">03</span>
+              <h3 class="item-name">Excentric Reducer</h3>
             </div>
-            <div class="item-sub">Flat-Bottom Drainage &amp; Slurry Profile</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 400mm</span></span>
-              <span class="item-pressure-pill">SDR 11 &amp; SDR 17</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 400mm</span></span>
             </div>
           </div>
         </div>
@@ -1226,17 +984,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-end-cap.png" alt="End Caps" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">04</span>
-                <h3 class="item-name">End Caps</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">04</span>
+              <h3 class="item-name">End Caps</h3>
             </div>
-            <div class="item-sub">Extrusion Welding &amp; Custom Thin Sizes Available</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 1200mm</span></span>
-              <span class="item-pressure-pill">SDR 11 &amp; SDR 17</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 1200mm</span></span>
             </div>
           </div>
         </div>
@@ -1246,16 +999,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-bend-90.png" alt="Molded Bends 90°" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">05</span>
-                <h3 class="item-name">Molded Bends — 90°</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">05</span>
+              <h3 class="item-name">Molded Bends — 90°</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 630mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -1265,16 +1014,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-tee-equal.png" alt="Molded Tee Equal" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">06</span>
-                <h3 class="item-name">Molded Tee (Equal)</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">06</span>
+              <h3 class="item-name">Molded Tee (Equal)</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 630mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -1284,16 +1029,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-bend-45.png" alt="Molded Bends 45°" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">07</span>
-                <h3 class="item-name">Molded Bends — 45°</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">07</span>
+              <h3 class="item-name">Molded Bends — 45°</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 630mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -1303,16 +1044,12 @@
             <img src="/images/fittings/cropped/butt-fusion/short-reducing-tee.png" alt="Molded Unequal Tee / Reducing Tee" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">08</span>
-                <h3 class="item-name">Molded Unequal / Reducing Tee</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">08</span>
+              <h3 class="item-name">Molded Unequal / Reducing Tee</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">Up to 630mm</span></span>
-              <span class="item-pressure-pill">SDR 11 / SDR 13.5</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">Up to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -1340,16 +1077,15 @@
           <span class="brand-name">PLASTOGUARD</span>
         </div>
         <div class="header-meta">
-          <div>ISO 4427-3 • IS 4984 • EN 12201-3</div>
+          <div>GSTIN: <strong>27ANMPD5199E1ZR</strong></div>
         </div>
       </header>
 
       <div class="section-header-strip">
         <div class="section-title-group">
           <span class="section-dot" aria-hidden="true"></span>
-          <h2 class="catalog-section-title">Butt Fusion — Long Spigot</h2>
+          <h2 class="catalog-section-title">Butt Fusion Fittings — Long Spigot</h2>
         </div>
-        <div class="catalog-section-sub">PE100 • Electrofusion &amp; Butt Weld • 20mm–800mm</div>
       </div>
 
       <div class="products-list">
@@ -1359,17 +1095,12 @@
             <img src="/images/fittings/cropped/butt-fusion/long-flange-adapter.png" alt="Flange Adapter Long Spigot" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">01</span>
-                <h3 class="item-name">Flange Adapter (Long Spigot)</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">01</span>
+              <h3 class="item-name">Flange Adapter (Long Spigot)</h3>
             </div>
-            <div class="item-sub">For Electrofusion Coupler or Direct Butt Fusion</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 500mm</span></span>
-              <span class="item-pressure-pill">PN 10 &amp; PN 16 (SDR 11 &amp; SDR 17)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 500mm</span></span>
             </div>
           </div>
         </div>
@@ -1379,17 +1110,12 @@
             <img src="/images/fittings/cropped/butt-fusion/long-concentric-reducer.png" alt="Concentric Reducer Long Spigot" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">02</span>
-                <h3 class="item-name">Concentric Reducer — Long Spigot</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">02</span>
+              <h3 class="item-name">Concentric Reducer — Long Spigot</h3>
             </div>
-            <div class="item-sub">For Electrofusion With Pipe or Coupler</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 630mm</span></span>
-              <span class="item-pressure-pill">PN 10 &amp; PN 16</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -1399,17 +1125,12 @@
             <img src="/images/fittings/cropped/butt-fusion/long-end-cap.png" alt="End Caps Long Spigot" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">03</span>
-                <h3 class="item-name">End Caps (Long Spigot)</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">03</span>
+              <h3 class="item-name">End Caps (Long Spigot)</h3>
             </div>
-            <div class="item-sub">Extended Spigot Profile</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 500mm</span></span>
-              <span class="item-pressure-pill">SDR 11 &amp; SDR 17</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 500mm</span></span>
             </div>
           </div>
         </div>
@@ -1419,16 +1140,12 @@
             <img src="/images/fittings/cropped/butt-fusion/long-bend.png" alt="Molded Bends Long Spigot" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">04</span>
-                <h3 class="item-name">Molded Bends (Long Spigot)</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">04</span>
+              <h3 class="item-name">Molded Bends (Long Spigot)</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">63mm to 800mm</span></span>
-              <span class="item-pressure-pill">SDR 11 (PN16)</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">63mm to 800mm</span></span>
             </div>
           </div>
         </div>
@@ -1438,16 +1155,12 @@
             <img src="/images/fittings/cropped/butt-fusion/long-tee-equal.png" alt="Molded Equal Tee Long Spigot" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">05</span>
-                <h3 class="item-name">Molded Equal Tee (Long Spigot)</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">05</span>
+              <h3 class="item-name">Molded Equal Tee (Long Spigot)</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">Up to 800mm</span></span>
-              <span class="item-pressure-pill">SDR 11 / SDR 13.5 / SDR 17</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">Up to 800mm</span></span>
             </div>
           </div>
         </div>
@@ -1457,16 +1170,12 @@
             <img src="/images/fittings/cropped/butt-fusion/long-reducing-tee.png" alt="Molded Unequal Tee / Reducing Tee Long Spigot" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">06</span>
-                <h3 class="item-name">Molded Unequal / Reducing Tee</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">06</span>
+              <h3 class="item-name">Molded Unequal / Reducing Tee</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">Up to 630mm</span></span>
-              <span class="item-pressure-pill">SDR 11 / SDR 13.5</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">Up to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -1476,16 +1185,12 @@
             <img src="/images/fittings/cropped/butt-fusion/long-cross-4way.png" alt="Molded Cross / Unequal Tee 4-Way" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">07</span>
-                <h3 class="item-name">Molded Cross / 4-Way Tee</h3>
-              </div>
-              <span class="item-material-chip">PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">07</span>
+              <h3 class="item-name">Molded Cross / 4-Way Tee</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">Up to 315mm</span></span>
-              <span class="item-pressure-pill">SDR 11 / SDR 13.5</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">Up to 315mm</span></span>
             </div>
           </div>
         </div>
@@ -1513,7 +1218,7 @@
           <span class="brand-name">PLASTOGUARD</span>
         </div>
         <div class="header-meta">
-          <div>DIN 2501 • ANSI B16.5 • IS 8360</div>
+          <div>GSTIN: <strong>27ANMPD5199E1ZR</strong></div>
         </div>
       </header>
 
@@ -1522,7 +1227,6 @@
           <span class="section-dot" aria-hidden="true"></span>
           <h2 class="catalog-section-title">Flanges &amp; Fabricated Fittings</h2>
         </div>
-        <div class="catalog-section-sub">HDPE, PPH, PVC &amp; IPS Compatible • 20mm–1600mm</div>
       </div>
 
       <div class="products-list">
@@ -1532,36 +1236,27 @@
             <img src="/images/fittings/cropped/flanges/steel-reinforced.png" alt="Flanges Steel Reinforced" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">01</span>
-                <h3 class="item-name">Flanges — Steel Reinforced</h3>
-              </div>
-              <span class="item-material-chip">PP / PE + Steel Core</span>
+            <div class="item-title-wrap">
+              <span class="item-index">01</span>
+              <h3 class="item-name">Flanges — Steel Reinforced</h3>
             </div>
-            <div class="item-sub">Slip-On Type • Custom Bore &amp; Threaded Sizes Available</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 1000mm</span></span>
-              <span class="item-pressure-pill">DIN 2501 / ANSI #150</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 1000mm</span></span>
             </div>
           </div>
         </div>
 
         <div class="item-row">
           <div class="item-image-col">
-            <img src="/images/fittings/cropped/flanges/blind-flange.png" alt="Blind Flanges in PE and Steel" />
+            <img src="/images/fittings/cropped/flanges/blind-flange.png" alt="Blind Flanges" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">02</span>
-                <h3 class="item-name">Blind Flanges</h3>
-              </div>
-              <span class="item-material-chip">PE &amp; Carbon Steel</span>
+            <div class="item-title-wrap">
+              <span class="item-index">02</span>
+              <h3 class="item-name">Blind Flanges</h3>
             </div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 1000mm</span></span>
-              <span class="item-pressure-pill">DIN 2501 / ANSI #150 • PN10 / PN16</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 1000mm</span></span>
             </div>
           </div>
         </div>
@@ -1571,17 +1266,12 @@
             <img src="/images/fittings/cropped/flanges/metallic-backing-ring.png" alt="Carbon Steel and Stainless Steel Flanges" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">03</span>
-                <h3 class="item-name">Carbon Steel &amp; Stainless Steel Flanges</h3>
-              </div>
-              <span class="item-material-chip">CS / SS304 / SS316</span>
+            <div class="item-title-wrap">
+              <span class="item-index">03</span>
+              <h3 class="item-name">Carbon Steel &amp; Stainless Steel Flanges</h3>
             </div>
-            <div class="item-sub">Slip-On Backing Rings • Galvanized / Epoxy Coated</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 1600mm</span></span>
-              <span class="item-pressure-pill">DIN / ANSI #150 / BS10 Tables D–F</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 1600mm</span></span>
             </div>
           </div>
         </div>
@@ -1591,17 +1281,12 @@
             <img src="/images/fittings/cropped/flanges/weldneck-puddle.png" alt="Weldneck and Puddle Flange" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">04</span>
-                <h3 class="item-name">Weldneck &amp; Puddle Flange</h3>
-              </div>
-              <span class="item-material-chip">PE100 / Steel</span>
+            <div class="item-title-wrap">
+              <span class="item-index">04</span>
+              <h3 class="item-name">Weldneck &amp; Puddle Flange</h3>
             </div>
-            <div class="item-sub">Butt-Weld Type • Wall Stops &amp; Tank Waterstop Collar</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 800mm</span></span>
-              <span class="item-pressure-pill">Hydrostatic Wall Collar</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 800mm</span></span>
             </div>
           </div>
         </div>
@@ -1611,57 +1296,42 @@
             <img src="/images/fittings/cropped/flanges/butterfly-valve-spacer.png" alt="Spacers for Butterfly Valves" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">05</span>
-                <h3 class="item-name">Spacers for Butterfly Valves</h3>
-              </div>
-              <span class="item-material-chip">HDPE / PP</span>
+            <div class="item-title-wrap">
+              <span class="item-index">05</span>
+              <h3 class="item-name">Spacers for Butterfly Valves</h3>
             </div>
-            <div class="item-sub">Flanged or Ring Type • With / Without Gasket Grooves</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 1000mm (1/2&quot; – 40&quot;)</span></span>
-              <span class="item-pressure-pill">Disc Clearance Ring</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 1000mm (1/2&quot; – 40&quot;)</span></span>
             </div>
           </div>
         </div>
 
         <div class="item-row">
           <div class="item-image-col">
-            <img src="/images/fittings/cropped/fabricated/fabricated-bends.png" alt="Fabricated Bends IS 8360 Part 2" />
+            <img src="/images/fittings/cropped/fabricated/fabricated-bends.png" alt="Fabricated Bends" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">06</span>
-                <h3 class="item-name">Fabricated Bends (IS 8360 Part 2)</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">06</span>
+              <h3 class="item-name">Fabricated Bends (22.5° / 45° / 60° / 90°)</h3>
             </div>
-            <div class="item-sub">22.5°, 45°, 60° &amp; 90° • 2/3/4-Piece Segmented • R=1.0D &amp; R=1.5D</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 630mm</span></span>
-              <span class="item-pressure-pill">PN 6, PN 10 &amp; PN 16</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 630mm</span></span>
             </div>
           </div>
         </div>
 
         <div class="item-row">
           <div class="item-image-col">
-            <img src="/images/fittings/cropped/fabricated/fabricated-tees.png" alt="Fabricated Equal and Reducing Tee IS 8360 Part 3" />
+            <img src="/images/fittings/cropped/fabricated/fabricated-tees.png" alt="Fabricated Equal and Reducing Tee" />
           </div>
           <div class="item-info-col">
-            <div class="item-header-line">
-              <div class="item-title-wrap">
-                <span class="item-index">07</span>
-                <h3 class="item-name">Fabricated Equal &amp; Reducing Tee</h3>
-              </div>
-              <span class="item-material-chip">PE80 &amp; PE100</span>
+            <div class="item-title-wrap">
+              <span class="item-index">07</span>
+              <h3 class="item-name">Fabricated Equal &amp; Reducing Tee</h3>
             </div>
-            <div class="item-sub">IS 8360 Part 3 • Butt Fusion &amp; Electrofusion</div>
             <div class="item-specs-line">
-              <span class="item-range-pill"><span class="item-range-label">Range</span><span class="item-range-val">20mm to 630mm</span></span>
-              <span class="item-pressure-pill">PN 10 &amp; PN 16</span>
+              <span class="item-size-pill"><span class="item-size-label">Size :</span><span class="item-size-val">20mm to 630mm</span></span>
             </div>
           </div>
         </div>
@@ -1673,10 +1343,7 @@
         <div class="footer-header-row">
           <div class="footer-brand">
             <img src="/plastoguard-logo.png" alt="PlastoGuard Logo" class="footer-logo" />
-            <div>
-              <span class="footer-title">PLASTOGUARD</span>
-              <span class="footer-sub">NJ Enterprises • Infrastructure Piping</span>
-            </div>
+            <span class="footer-title">PLASTOGUARD</span>
           </div>
           <div class="footer-gstin">GSTIN: 27ANMPD5199E1ZR</div>
         </div>
