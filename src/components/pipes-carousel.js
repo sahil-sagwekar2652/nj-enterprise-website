@@ -144,7 +144,7 @@ export function initPipesCarousel() {
       <div class="mt-10 sm:mt-12 text-center flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4">
         <a
           href="/pipes-and-fittings/index.html"
-          class="inline-flex items-center justify-center gap-2.5 px-8 py-4 sm:py-3.5 rounded-full bg-deep-navy hover:bg-safety-orange active:bg-safety-orange text-white font-technical-data text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 group min-h-[50px] sm:min-h-0 touch-manipulation"
+          class="inline-flex items-center justify-center gap-2.5 px-8 py-4 sm:py-3.5 rounded-none bg-deep-navy hover:bg-safety-orange active:bg-safety-orange text-white font-technical-data text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-0.5 group min-h-[50px] sm:min-h-0 touch-manipulation"
         >
           <span>View All Products</span>
           <svg class="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">

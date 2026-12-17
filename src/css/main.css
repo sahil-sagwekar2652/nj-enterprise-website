@@ -34,3 +34,18 @@
   -ms-overflow-style: none !important;
   scrollbar-width: none !important;
 }
+
+/* Crisp sharp card aesthetics with a slight shadow below on hover */
+@layer components {
+  :is(a, article)[class*="border"][class*="rounded-"],
+  div.product-card[class*="border"],
+  div[class*="border"][class*="rounded-"]:is([class*="p-5"], [class*="p-6"]):not(nav *):not(#whatsapp-popup) {
+    transition: box-shadow 0.25s ease, transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+  }
+
+  :is(a, article)[class*="border"][class*="rounded-"]:hover,
+  div.product-card[class*="border"]:hover,
+  div[class*="border"][class*="rounded-"]:is([class*="p-5"], [class*="p-6"]):not(nav *):not(#whatsapp-popup):hover {
+    box-shadow: 0 10px 15px -8px rgba(11, 28, 48, 0.20), 0 4px 6px -4px rgba(11, 28, 48, 0.10) !important;
+  }
+}

@@ -272,7 +272,7 @@ export function initHomeCarousel() {
                 type="button"
                 id="coverflow-prev-btn"
                 aria-label="Previous product"
-                class="absolute left-1 sm:left-3 md:left-[calc(50%-205px)] lg:left-[calc(50%-195px)] xl:left-[calc(50%-210px)] top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-full bg-white/20 hover:bg-safety-orange active:bg-safety-orange text-white border border-white/30 backdrop-blur-md flex items-center justify-center shadow-xl transition-all duration-200 hover:scale-110 active:scale-95 focus:outline-none touch-manipulation">
+                class="absolute left-1 sm:left-3 md:left-[calc(50%-205px)] lg:left-[calc(50%-195px)] xl:left-[calc(50%-210px)] top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-none bg-white/20 hover:bg-safety-orange active:bg-safety-orange text-white border border-white/30 backdrop-blur-md flex items-center justify-center shadow-xl transition-all duration-200 hover:scale-110 active:scale-95 focus:outline-none touch-manipulation">
                 <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
                 </svg>
@@ -282,7 +282,7 @@ export function initHomeCarousel() {
                 type="button"
                 id="coverflow-next-btn"
                 aria-label="Next product"
-                class="absolute right-1 sm:right-3 md:right-[calc(50%-205px)] lg:right-[calc(50%-195px)] xl:right-[calc(50%-210px)] top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-full bg-white/20 hover:bg-safety-orange active:bg-safety-orange text-white border border-white/30 backdrop-blur-md flex items-center justify-center shadow-xl transition-all duration-200 hover:scale-110 active:scale-95 focus:outline-none touch-manipulation">
+                class="absolute right-1 sm:right-3 md:right-[calc(50%-205px)] lg:right-[calc(50%-195px)] xl:right-[calc(50%-210px)] top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-none bg-white/20 hover:bg-safety-orange active:bg-safety-orange text-white border border-white/30 backdrop-blur-md flex items-center justify-center shadow-xl transition-all duration-200 hover:scale-110 active:scale-95 focus:outline-none touch-manipulation">
                 <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
                 </svg>

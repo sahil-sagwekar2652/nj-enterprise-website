@@ -240,7 +240,7 @@ export function renderHeader() {
               name="q"
               value="${initialSearchQ}"
               placeholder="Search..."
-              class="w-20 lg:w-24 xl:w-36 2xl:w-48 focus:w-36 xl:focus:w-48 bg-slate-surface border border-cad-blue/30 focus:border-safety-orange focus:ring-1 focus:ring-safety-orange rounded-full pl-7 pr-2.5 py-1.5 text-xs text-deep-navy outline-none transition-all placeholder:text-slate-400 font-body-md"
+              class="w-20 lg:w-24 xl:w-36 2xl:w-48 focus:w-36 xl:focus:w-48 bg-slate-surface border border-cad-blue/30 focus:border-safety-orange focus:ring-1 focus:ring-safety-orange rounded-none pl-7 pr-2.5 py-1.5 text-xs text-deep-navy outline-none transition-all placeholder:text-slate-400 font-body-md"
             />
           </form>
 
