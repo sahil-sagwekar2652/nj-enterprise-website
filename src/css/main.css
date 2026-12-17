@@ -49,14 +49,42 @@
     box-shadow: 0 10px 15px -8px rgba(11, 28, 48, 0.20), 0 4px 6px -4px rgba(11, 28, 48, 0.10) !important;
   }
 
-  /* Subgrid track alignment for Core Enclosure Categories cards */
-  @media (min-width: 768px) {
-    .enclosure-categories-grid > .enclosure-category-card {
-      grid-row: span 3;
-      display: grid;
-      grid-template-rows: auto 1fr auto;
-      grid-template-rows: subgrid;
-      align-content: stretch;
+  /* Expandable subtext drawer for Core Enclosure Categories list rows */
+  .enclosure-row-drawer {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition:
+      grid-template-rows 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.15s ease-out;
+  }
+
+  .enclosure-row-drawer-inner {
+    min-height: 0;
+    overflow: hidden;
+    transform: translateY(-4px);
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    transition:
+      grid-template-rows 0.32s cubic-bezier(0.16, 1, 0.3, 1) 40ms,
+      opacity 0.24s ease-out 40ms;
+  }
+
+  .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer-inner {
+    transform: translateY(0);
+    transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1) 40ms;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .enclosure-row-drawer,
+    .enclosure-row-drawer-inner,
+    .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer,
+    .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer-inner {
+      transition: none;
     }
   }
 }
