@@ -49,80 +49,187 @@
     box-shadow: 0 10px 15px -8px rgba(11, 28, 48, 0.20), 0 4px 6px -4px rgba(11, 28, 48, 0.10) !important;
   }
 
-  /* Expandable subtext drawer for Core Enclosure Categories list rows */
+  /* Split row choreography: expand text vertically -> shrink from right -> fade in hero specimen */
+  .enclosure-stage {
+    position: relative;
+  }
+
+  .enclosure-row-card {
+    transition:
+      box-shadow 0.25s ease,
+      border-color 0.25s ease,
+      background-color 0.25s ease;
+  }
+
+  .enclosure-stage:is(:hover, :focus-visible) .enclosure-row-card {
+    box-shadow: 0 10px 15px -8px rgba(11, 28, 48, 0.20), 0 4px 6px -4px rgba(11, 28, 48, 0.10) !important;
+  }
+
   .enclosure-row-drawer {
     display: grid;
     grid-template-rows: 0fr;
     opacity: 0;
     transition:
-      grid-template-rows 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-      opacity 0.15s ease-out;
+      grid-template-rows 0.2s cubic-bezier(0.16, 1, 0.3, 1) 0.04s,
+      opacity 0.14s ease-out;
   }
 
   .enclosure-row-drawer-inner {
     min-height: 0;
     overflow: hidden;
-    transform: translateY(-4px);
-    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translateY(-3px);
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1) 0.04s;
   }
 
-  .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer {
+  .enclosure-stage:is(:hover, :focus-visible) .enclosure-row-drawer {
     grid-template-rows: 1fr;
     opacity: 1;
     transition:
-      grid-template-rows 0.32s cubic-bezier(0.16, 1, 0.3, 1) 40ms,
-      opacity 0.24s ease-out 40ms;
+      grid-template-rows 0.24s cubic-bezier(0.16, 1, 0.3, 1) 0.03s,
+      opacity 0.2s ease-out 0.05s;
   }
 
-  .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer-inner {
+  .enclosure-stage:is(:hover, :focus-visible) .enclosure-row-drawer-inner {
     transform: translateY(0);
-    transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1) 40ms;
+    transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1) 0.03s;
   }
 
-  .enclosure-hero-preview {
-    clip-path: inset(0 0 100% 0);
-    opacity: 0;
-    transform: translateY(-6px);
-    transition:
-      clip-path 0.22s cubic-bezier(0.16, 1, 0.3, 1),
-      opacity 0.16s ease-out,
-      transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  @media (max-width: 639px) {
+    .enclosure-stage {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .enclosure-side-hero {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      margin-top: 0;
+      border-width: 0px;
+      overflow: hidden;
+      transition:
+        grid-template-rows 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+        opacity 0.16s ease-out,
+        margin-top 0.22s ease,
+        border-width 0s linear 0.22s;
+    }
+
+    .enclosure-side-hero-inner {
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .enclosure-side-hero-inner img {
+      aspect-ratio: 3 / 2;
+      width: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero {
+      grid-template-rows: 1fr;
+      opacity: 1;
+      margin-top: 8px;
+      border-width: 1px;
+      transition:
+        grid-template-rows 0.26s cubic-bezier(0.16, 1, 0.3, 1) 0.14s,
+        opacity 0.24s ease-out 0.22s,
+        margin-top 0.26s ease 0.14s,
+        border-width 0s linear 0.14s;
+    }
+
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero.is-featured {
+      border-width: 2px;
+    }
   }
 
-  .enclosure-hero-preview img {
-    transform: scale(1.07);
-    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  }
+  @media (min-width: 640px) {
+    .enclosure-stage {
+      display: flex;
+      flex-direction: row;
+      align-items: stretch;
+    }
 
-  .enclosure-list-row:is(:hover, :focus-visible) .enclosure-hero-preview {
-    clip-path: inset(0 0 0 0);
-    opacity: 1;
-    transform: translateY(0);
-    transition:
-      clip-path 0.36s cubic-bezier(0.16, 1, 0.3, 1) 70ms,
-      opacity 0.26s ease-out 70ms,
-      transform 0.36s cubic-bezier(0.16, 1, 0.3, 1) 70ms;
-  }
+    .enclosure-row-card {
+      flex: 1 1 0%;
+      min-width: 0;
+    }
 
-  .enclosure-list-row:is(:hover, :focus-visible) .enclosure-hero-preview img {
-    transform: scale(1);
-    transition: transform 0.48s cubic-bezier(0.16, 1, 0.3, 1) 70ms;
+    .enclosure-side-hero {
+      flex: 0 0 0px;
+      width: 0px;
+      margin-left: 0px;
+      position: relative;
+      min-width: 0;
+      overflow: hidden;
+      opacity: 0;
+      border-width: 0px;
+      transition:
+        width 0.22s cubic-bezier(0.16, 1, 0.3, 1) 0.04s,
+        flex-basis 0.22s cubic-bezier(0.16, 1, 0.3, 1) 0.04s,
+        margin-left 0.22s cubic-bezier(0.16, 1, 0.3, 1) 0.04s,
+        opacity 0.14s ease-out,
+        box-shadow 0.2s ease,
+        border-width 0s linear 0.14s;
+    }
+
+    .enclosure-side-hero-inner {
+      position: absolute;
+      inset: 0;
+    }
+
+    .enclosure-side-hero-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transform: scale(1.06);
+      transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero {
+      flex: 0 0 184px;
+      width: 184px;
+      margin-left: 12px;
+      opacity: 1;
+      border-width: 1px;
+      box-shadow: 0 10px 15px -8px rgba(11, 28, 48, 0.20), 0 4px 6px -4px rgba(11, 28, 48, 0.10);
+      transition:
+        width 0.3s cubic-bezier(0.16, 1, 0.3, 1) 0.18s,
+        flex-basis 0.3s cubic-bezier(0.16, 1, 0.3, 1) 0.18s,
+        margin-left 0.3s cubic-bezier(0.16, 1, 0.3, 1) 0.18s,
+        opacity 0.26s ease-out 0.28s,
+        box-shadow 0.26s ease-out 0.28s,
+        border-width 0s linear 0.26s;
+    }
+
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero.is-featured {
+      border-width: 2px;
+    }
+
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero-inner img {
+      transform: scale(1);
+      transition: transform 0.42s cubic-bezier(0.16, 1, 0.3, 1) 0.28s;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
+    .enclosure-stage,
     .enclosure-row-drawer,
     .enclosure-row-drawer-inner,
-    .enclosure-hero-preview,
-    .enclosure-hero-preview img,
-    .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer,
-    .enclosure-list-row:is(:hover, :focus-visible) .enclosure-row-drawer-inner,
-    .enclosure-list-row:is(:hover, :focus-visible) .enclosure-hero-preview,
-    .enclosure-list-row:is(:hover, :focus-visible) .enclosure-hero-preview img {
+    .enclosure-side-hero,
+    .enclosure-side-hero-inner img,
+    .enclosure-stage:is(:hover, :focus-visible),
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-row-drawer,
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-row-drawer-inner,
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero,
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero-inner img {
       transition: none;
     }
 
-    .enclosure-list-row:is(:hover, :focus-visible) .enclosure-hero-preview {
-      clip-path: inset(0 0 0 0);
+    .enclosure-stage:is(:hover, :focus-visible) .enclosure-side-hero-inner img {
       transform: none;
     }
   }
